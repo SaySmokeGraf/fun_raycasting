@@ -50,8 +50,3 @@ class Scene:
     def player(self) -> Player:
         """Игрок."""
         return self._player
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

@@ -84,8 +84,3 @@ class Map:
             return self._map[y][x]
         else:
             return self._default_value
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

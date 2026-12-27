@@ -124,8 +124,3 @@ class Player:
     def angle(self) -> float:
         """Угол направления взгляда в градусах."""
         return self._angle
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

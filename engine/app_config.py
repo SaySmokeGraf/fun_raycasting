@@ -14,8 +14,3 @@ RAY_ONE_STEP = 1 / STEPS_PER_UNIT
 LIST_DISTS = list(range(0, L_RENDER * STEPS_PER_UNIT))
 for i in range(len(LIST_DISTS)):
     LIST_DISTS[i] /= STEPS_PER_UNIT
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

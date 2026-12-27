@@ -15,9 +15,4 @@ VFOV = 60               # [градусы]
 PLAYER_SPEED = 1.0      # [клетки/с]
 PLAYER_CAM_SPEED = 90   # [градусы/с]
 PLAYER_SIDE = 0.2     # [клетки]
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')
     
