@@ -184,8 +184,3 @@ class SquareCollider:
     def points(self) -> tuple[Point]:
         """Значащие точки коллайдера."""
         return self._points
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

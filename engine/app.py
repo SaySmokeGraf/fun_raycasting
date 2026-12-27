@@ -92,8 +92,3 @@ class App:
                 self._scene.player.move()
                 self._scene.solve_collisions()
                 self._clock.tick(FPS)
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

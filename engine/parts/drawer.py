@@ -97,8 +97,3 @@ class Drawer:
                 return floor_x, floor_y, r
             
         return None, None, L_RENDER
-
-
-if __name__ == "__main__":
-    print(__doc__)
-    input('Введите Enter, чтобы выйти.')

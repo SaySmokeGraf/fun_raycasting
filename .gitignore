@@ -1,1 +1,8 @@
-__pycache__
+# auto
+__pycache__/
+
+# devtools
+.venv/
+
+# local planning
+.planning/
